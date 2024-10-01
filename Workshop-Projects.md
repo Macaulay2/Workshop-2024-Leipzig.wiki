@@ -40,7 +40,7 @@ in one.
 ---
 
 ### Gauge transform of linear systems of PDEs
-**Group leader(s):** Anna-Laura Sattelberger
+**Group leader(s):** Anna-Laura Sattelberger, Mahrud Sayrafi
 
 **Abstract:** 	The Weyl algebra, denoted $D$, is a non-commutative $\mathbb{C}$-algebra that encodes linear differential operators with polynomial coefficients in the variables $x_1,\ldots,x_n$. To an operator $P\in D$, one associates the partial differential equation $P\bullet f(x_1,\ldots,x_n)=0$. Systems of such PDEs correspond to left ideals in the Weyl algebra. Given a $D$-ideal $I$, one has a big freedom in choosing generators of $I$ - for instance, by varying the monomial order on $D$, one obtains different Gröbner bases of $I$. 
 	
