@@ -60,15 +60,15 @@ Now let $I$ be a $D$-ideal of holonomic rank $m$. In physics, it is common to wr
 
 ---
 
-### 
-**Group leader(s):**
+### Convex Geometry (to be confirmed)
+**Group leader(s):** Lars Kastner
 
 **Abstract:**
 
 ---
 
-### 
-**Group leader(s):**
+### Algebraic Biology (to be confirmed)
+**Group leader(s):** Heather Harrington
 
 **Abstract:**
 
