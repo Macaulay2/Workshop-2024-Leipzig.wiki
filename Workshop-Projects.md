@@ -53,8 +53,8 @@ Now let $I$ be a $D$-ideal of holonomic rank $m$. In physics, it is common to wr
 
 ---
 
-### 
-**Group leader(s):**
+### Algebraic Statistics
+**Group leader(s):** Carlos Amendola, Ben Hollering
 
 **Abstract:**
 
