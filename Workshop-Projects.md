@@ -61,8 +61,7 @@ This will be very useful for yoga with PDEs both for mathematicians and physicis
 ### Algebraic Statistics
 **Group leader(s):** Carlos Amendola, Ben Hollering
 
-**Abstract:**
-Graphical models are fundamental objects in statistics which use a graph to represent conditional independence structures and causal relationships between random variables. When the random variables involved are Gaussian or discrete, the parameterization of the statistical model is actually a rational map and thus can be studied with tools from algebraic geometry. This project will be focused around extending the functionality in GraphicalModels.m2 to new families of statistical models as well as unifying some of the various packages used for computation concerning graphical models. 
+**Abstract:** Graphical models are fundamental objects in statistics which use a graph to represent conditional independence structures and causal relationships between random variables. When the random variables involved are Gaussian or discrete, the parameterization of the statistical model is actually a rational map and thus can be studied with tools from algebraic geometry. This project will be focused around extending the functionality in GraphicalModels.m2 to new families of statistical models as well as unifying some of the various packages used for computation concerning graphical models. 
 ---
 
 ### Convex Geometry (to be confirmed)
