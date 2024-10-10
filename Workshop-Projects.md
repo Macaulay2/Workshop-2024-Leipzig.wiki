@@ -1,5 +1,26 @@
 Here is a list of proposed projects for this workshop.
 
+### Game Theory
+**Group leader(s):** Irem Portakal
+
+**Abstract:** The existence of Nash equilibria was proven by Nash in 1950 using
+fixed-point theorems from topology, and he did so in just one page. This
+breakthrough sparked great interest in the game theory community, and it
+has remained a hot topic ever since. A similar shift is now occurring
+with the use of algebraic geometry in game theory. Computing different
+types of equilibria is a nonlinear algebra problem, using both classical
+functions from Macaulay2 and newer packages like GraphicalModels. Our
+goal is to create a GameTheory package that combines all of these tools
+in one.
+
+References:
+- [Polynomial systems arising from Nash equilibria](https://www.juliahomotopycontinuation.org/examples/nash/)
+- [Geometry of dependency equilibria](https://arxiv.org/abs/2201.05506)
+- [Game theory of undirected graphical models](https://arxiv.org/abs/2402.13246)
+- [Combinatorics of correlated equilibria](https://arxiv.org/abs/2209.13938)
+
+---
+
 ### Algebraic Analysis
 **Group leader(s):** Anna-Laura Sattelberger, Mahrud Sayrafi
 
@@ -47,27 +68,6 @@ Grassmannians
 - K. Rose, M.L. Telek: Computing positive tropical varieties and lower
 bounds on the number of positive roots
   https://arxiv.org/abs/2408.15719
-
----
-
-### Game Theory
-**Group leader(s):** Irem Portakal
-
-**Abstract:** The existence of Nash equilibria was proven by Nash in 1950 using
-fixed-point theorems from topology, and he did so in just one page. This
-breakthrough sparked great interest in the game theory community, and it
-has remained a hot topic ever since. A similar shift is now occurring
-with the use of algebraic geometry in game theory. Computing different
-types of equilibria is a nonlinear algebra problem, using both classical
-functions from Macaulay2 and newer packages like GraphicalModels. Our
-goal is to create a GameTheory package that combines all of these tools
-in one.
-
-References:
-- [Polynomial systems arising from Nash equilibria](https://www.juliahomotopycontinuation.org/examples/nash/)
-- [Geometry of dependency equilibria](https://arxiv.org/abs/2201.05506)
-- [Game theory of undirected graphical models](https://arxiv.org/abs/2402.13246)
-- [Combinatorics of correlated equilibria](https://arxiv.org/abs/2209.13938)
 
 ---
 
