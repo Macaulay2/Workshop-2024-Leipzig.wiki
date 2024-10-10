@@ -63,6 +63,12 @@ functions from Macaulay2 and newer packages like GraphicalModels. Our
 goal is to create a GameTheory package that combines all of these tools
 in one.
 
+References:
+- [Polynomial systems arising from Nash equilibria](https://www.juliahomotopycontinuation.org/examples/nash/)
+- [Geometry of dependency equilibria](https://arxiv.org/abs/2201.05506)
+- [Game theory of undirected graphical models](https://arxiv.org/abs/2402.13246)
+- [Combinatorics of correlated equilibria](https://arxiv.org/abs/2209.13938)
+
 ---
 
 ### Convex Geometry (to be confirmed)
