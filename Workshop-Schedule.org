@@ -7,4 +7,4 @@ Here is a tentative schedule for the workshop.
 | 12:00 - 13:30 |                | Lunch Break     | Lunch Break       |                  |
 | 13:30 - 14:30 | Opening        | Invited Talk #1 | Invited Talk #2   |                  |
 | 15:00 - 16:45 | Projects       | Projects        | Projects          |                  |
-| 17:00 - 18:00 | Projects       | Lightning Talks | Biergarten        |                  |
+| 17:00 - 18:00 | Projects       | Lightning Talks | Go to Biergarten  |                  |
