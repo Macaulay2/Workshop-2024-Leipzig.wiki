@@ -1,0 +1,9 @@
+Here is a tentative schedule for the workshop.
+
+| Time          | Monday, Nov 25 | Tuesday, Nov 26 | Wednesday, Nov 27 | Thursday, Nov 28 |
+|---------------+----------------+-----------------+-------------------+------------------|
+| 09:00 - 10:00 |                | Tutorial #1     | Tutorial #2       | Presentations    |
+| 10:15 - 12:00 |                | Projects        | Projects          | Presentations    |
+| 12:00 - 13:30 |                | Lunch Break     | Lunch Break       |                  |
+| 13:30 - 14:30 | Opening        | Invited Talk #1 | Invited Talk #2   |                  |
+| 15:00 - 17:00 | Projects       | Projects        | Projects          |                  |
