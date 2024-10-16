@@ -71,10 +71,6 @@ bounds on the number of positive roots
 
 ---
 
-### Convex Geometry (to be confirmed)
-
----
-
-### Algebraic Biology (to be confirmed)
+### Polyhedral Geometry (to be confirmed)
 
 ---
