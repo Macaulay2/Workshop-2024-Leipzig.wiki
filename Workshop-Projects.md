@@ -1,5 +1,7 @@
 Here is a list of proposed projects for this workshop.
 
+---
+
 ### Game Theory
 **Group leader(s):** Irem Portakal
 
@@ -68,9 +70,3 @@ Grassmannians
 - K. Rose, M.L. Telek: Computing positive tropical varieties and lower
 bounds on the number of positive roots
   https://arxiv.org/abs/2408.15719
-
----
-
-### Polyhedral Geometry (to be confirmed)
-
----
