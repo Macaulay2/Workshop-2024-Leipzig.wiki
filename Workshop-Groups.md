@@ -1,3 +1,7 @@
+The groups assignments are tentative. If you don't see your name here (e.g. if you signed up late), please contact one of the organizers (Mahrud or Ben). Similarly, if you would like to switch to a different group, please contact one of us.
+
+In the coming weeks, your group leader will contact you to schedule an introductory meeting before the workshop.
+
 ### Algebraic Analysis
 | Anna-Laura | Sattelberger
 -- | --
