@@ -34,4 +34,4 @@ Here are some further advice to keep in mind.
 
 <hr />
 
-**Acknowledgement**. This agreement is based on the community agreement created by the ECCO organizers for the “Encuentro Colombiano de Combinatoria'' conference and the QTMC organizers for the “Queer and Trans Mathematicians in Combinatorics” conference.
+**Acknowledgement**. This agreement is based on the community agreement created by the ECCO organizers for the “Encuentro Colombiano de Combinatoria'' conference and the QTMC organizers for the “Queer and Trans Mathematicians in Combinatorics” conference, which was later adopted for the 2023 Macaulay2 workshop in Minneapolis.
