@@ -6,7 +6,7 @@ We are committed to creating a workshop which is welcoming to all participants r
 
 <br />
 
-If a participant engages in any form of discriminatory or harassing behavior, workshop organizers may take any action that is deemed appropriate at the time. If you are being harassed, made to feel uncomfortable with the way you are being treated, notice someone else being harassed, or if you have any other concerns, please use this [anonymous form](https://forms.gle/sT66ds2XQmpkYFkr5).
+If a participant engages in any form of discriminatory or harassing behavior, workshop organizers may take any action that is deemed appropriate at the time. If you are being harassed, made to feel uncomfortable with the way you are being treated, notice someone else being harassed, or if you have any other concerns, please use this [anonymous form](https://forms.gle/EusBqFjn2sy3RogS9).
 
 <br />
 
