@@ -6,10 +6,12 @@ In the coming weeks, your group leader will contact you to schedule an introduct
 | Anna-Laura | Sattelberger
 -- | --
 Mahrud | Sayrafi
+Carlos | Rodriguez
 Devlin | Mallory
 Joris | Koefler
 Francesca | Zaffalon
 Hendrik | Schroeder
+Paul | Görlach
 
 ### Algebraic Statistics
 | Carlos | Amendola |
@@ -21,6 +23,8 @@ Angelo | El Saliby
 Nataliia | Kushnerchuk
 Pratik | Misra
 Daniele | Tramontano
+Manes | Lehmann
+Oriol | Reig
 
 ### Game Theory
 
@@ -34,6 +38,8 @@ Vincenzo | Galgano
 Laura | Casabella
 Lorenzo | De Biase
 Zhuang | He
+Erin | Connelly
+Hannah | Tillmann-Morris
 
 ### (Positive) Tropical Geometry
 Yue | Ren
