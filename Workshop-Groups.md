@@ -17,7 +17,6 @@ Paul | Görlach
 | Carlos | Amendola |
 -- | --
 Ben | Hollering
-Barbara | Betti
 Felix | Lotter
 Angelo | El Saliby
 Nataliia | Kushnerchuk
@@ -63,4 +62,6 @@ Souvik | Dey
 Leonie | Kayser
 Parian | Khezerlou
 Janina | Letz
+Barbara | Betti
+
 
