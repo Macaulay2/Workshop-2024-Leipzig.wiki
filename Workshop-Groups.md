@@ -48,7 +48,6 @@ Veronica | Calvo Cortes
 Máté | Telek
 Maximilian | Wiesmann
 Alheydis | Geiger
-Luca | Fiorindo
 Renata | Picciotto
 Aritra | Kundu
 Chamir | Ngandjia Mbembe
@@ -63,5 +62,4 @@ Leonie | Kayser
 Parian | Khezerlou
 Janina | Letz
 Barbara | Betti
-
-
+Luca | Fiorindo
