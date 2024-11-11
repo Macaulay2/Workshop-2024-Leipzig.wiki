@@ -39,6 +39,7 @@ Lorenzo | De Biase
 Zhuang | He
 Erin | Connelly
 Hannah | Tillmann-Morris
+Chenyang | Zhao
 
 ### (Positive) Tropical Geometry
 Yue | Ren
