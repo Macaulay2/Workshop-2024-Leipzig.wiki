@@ -12,7 +12,7 @@ Here is a tentative schedule for the workshop.
 Activities:
 - Git Tutorial: open source collaboration using git and GitHub
 - M2 Q&A Session: answers to your questions about Macaulay2
-- M2-Fu Tutorial: how to write your first package?
+- M2-Fu Tutorial: how to write your first package and optimize it?
 - Professional Development Panel
 
 
