@@ -12,6 +12,7 @@ Joris | Koefler
 Francesca | Zaffalon
 Hendrik | Schroeder
 Paul | Görlach
+Nicolas | Weiss
 
 ### Algebraic Statistics
 | Carlos | Amendola |
@@ -40,6 +41,7 @@ Zhuang | He
 Erin | Connelly
 Hannah | Tillmann-Morris
 Chenyang | Zhao
+Mieke | Fink
 
 ### (Positive) Tropical Geometry
 Yue | Ren
@@ -53,6 +55,7 @@ Renata | Picciotto
 Aritra | Kundu
 Chamir | Ngandjia Mbembe
 Tomasz | Wawak
+Julian | Weigert
 
 ### Commutative Algebra
 
