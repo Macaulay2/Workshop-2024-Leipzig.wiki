@@ -35,7 +35,6 @@ Niharika | Paul
 Elke | Neuhaus
 Giacomo | Maletto
 Vincenzo | Galgano
-Laura | Casabella
 Lorenzo | De Biase
 Zhuang | He
 Erin | Connelly
