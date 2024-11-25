@@ -56,7 +56,7 @@ Chamir | Ngandjia Mbembe
 Tomasz | Wawak
 Julian | Weigert
 
-### Commutative Algebra
+### Chow Forms
 
 Frank-Olaf | Schreyer
 -- | --
