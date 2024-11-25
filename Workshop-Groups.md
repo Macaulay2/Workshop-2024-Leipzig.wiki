@@ -41,7 +41,6 @@ Zhuang | He
 Erin | Connelly
 Hannah | Tillmann-Morris
 Chenyang | Zhao
-Mieke | Fink
 
 ### (Positive) Tropical Geometry
 Yue | Ren
